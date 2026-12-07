@@ -1,3 +1,5 @@
+name: Sinum Builder
+ 
 on:
   push:
     branches: [main]
